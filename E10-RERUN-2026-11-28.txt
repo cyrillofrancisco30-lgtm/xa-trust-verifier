@@ -1,0 +1,10 @@
+ID: XA-TRUST-E10-RERUN-2026-11-28-001
+Componente: e10_all_in_one.py
+Ambiente: ~/xa-trust-verifier
+Execução: python3 e10_all_in_one.py
+Resultado reportado: E10 PASS
+Testes: 5/5 condições retornaram True
+Origem: saída de terminal fornecida pelo usuário
+Classificação: EXECUTION REPORTED
+Verificação independente: NÃO ESTABELECIDA
+Homologação: NÃO ESTABELECIDA
