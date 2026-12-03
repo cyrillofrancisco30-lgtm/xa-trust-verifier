@@ -1,4 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XA Trust - Verificar Documento</title>
+</head>
+<body style="font-family:Arial;padding:20px;max-width:800px;margin:auto">
+<h1>🛡️ XA Trust - Verificador E19</h1>
+<p><b>Raiz publicada:</b><br>c90002674dfd937d3c8fdaa309d94e227243c7d971bf099e8b84e155b0a1979e</p>
+<p>Escolha o arquivo PDF para verificar:</p>
+<input type="file" id="arquivo" accept=".pdf">
+<br><br>
+<button onclick="verificar()" style="background:#16a34a;color:white;padding:15px 30px;border:none;border-radius:10px;font-weight:bold;font-size:16px">VERIFICAR DOCUMENTO</button>
+<div id="resultado" style="margin-top:20px;padding:15px;border-radius:10px;background:#f1f5f9"></div>
+<br>
+<a href="index.html">⬅ Voltar</a>
 
-
-
-c90002674dfd937d3c8fdaa309d94e227243c7d971bf099e8b84e155b0a1979e
+<script>
+async function verificar(){
+  const f = document.getElementById('arquivo').files[0];
+  const div = document.getElementById('resultado');
+  if(!f){ div.innerHTML = '⚠️ Escolha um arquivo primeiro.'; return; }
+  div.innerHTML = 'Calculando hash...';
+  const buf = await f.arrayBuffer();
+  const hashBuf = await crypto.subtle.digest('SHA-256', buf);
+  const hash = Array.from(new Uint8Array(hashBuf)).map(b=>b.toString(16).padStart(2,'0')).join('');
+  div.innerHTML = '<b>Hash do arquivo:</b><br>' + hash + '<br><br>Buscando prova publicada...';
+  try{
+    const resp = await fetch('publish_proof.json');
+    const prova = await resp.json();
+    const lista = prova.hashes || [];
+    if(lista.includes(hash)){
+      div.innerHTML = '<b style="color:green;font-size:20px">✅ DOCUMENTO AUTENTICO - Hash encontrado na prova publicada</b><br><br><b>Hash:</b><br>' + hash;
+    } else {
+      div.innerHTML = '<b style="color:red;font-size:20px">❌ DOCUMENTO NÃO ENCONTRADO / FALSIFICADO</b><br><br><b>Hash:</b><br>' + hash;
+    }
+  } catch(e){
+    div.innerHTML = '❌ Erro ao carregar publish_proof.json: ' + e;
+  }
+}
+</script>
+</body>
+</html>
