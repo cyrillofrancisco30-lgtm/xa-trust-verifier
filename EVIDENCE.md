@@ -1,24 +1,49 @@
-# XA-TRUST v1.0.0 - Evidence Pack
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XA Trust - Verificar Documento</title>
+<style>
+body { font-family: sans-serif; text-align: center; padding: 20px; }
+#resultado { word-break: break-all; margin-top: 20px; font-size: 14px; }
+.ok { color: green; font-weight: bold; }
+.erro { color: red; font-weight: bold; }
+button { padding: 12px 20px; margin-top: 10px; font-size: 16px; }
+</style>
+</head>
+<body>
+<h1>XA Trust - Verificar Documento</h1>
+<p>Escolha o documento oficial para verificar a autenticidade.</p>
+<input type="file" id="arquivo">
+<br>
+<button onclick="verificar()">VERIFICAR DOCUMENTO</button>
+<div id="resultado"></div>
 
-Tag: v1.0.0
-Commit: 06f7443
-Baseline: artifacts/BASELINE.txt
-Hashes: artifacts/SHA256SUMS.txt
-
-## Reproducao em clone limpo
-git clone https://github.com/cyrillofrancisco30-lgtm/xa-trust-verifier.git xa-trust-clean
-cd xa-trust-clean
-python3 e10_all_in_one.py
-Resultado: E10 PASS
-
-## Escopo
-E1-E10 ciclo fechado. Verificacao = assinatura + vigencia + nao revogado na emissao + claim de governanca.
-
-## Limitacoes conhecidas
-- Assinatura simulada / demonstrativa, nao Ed25519 real ainda
-- Sem rede, sem cache persistente, sem relogio confiavel externo
-- Chaves privadas nao incluidas no repo
-
-## Regra de ouro
-Recibo antigo, emitido antes da revogacao/rotacao, continua valido.
-Recibo novo, com chave antiga ou revogada, rejeita.
+<script>
+async function verificar() {
+  const file = document.getElementById('arquivo').files[0];
+  const div = document.getElementById('resultado');
+  if (!file) { div.innerHTML = "Escolha um arquivo primeiro."; return; }
+  div.innerHTML = "Calculando hash...";
+  const buf = await file.arrayBuffer();
+  const hashBuf = await crypto.subtle.digest
+('SHA-256', buf);
+  const hash = [...new Uint8Array(hashBuf)].map(b => b.toString(16).padStart(2,'0')).join('');
+  try {
+    const resp = await fetch('publish_proof.json');
+    const proof = await resp.json();
+    const lista = proof.hashes || proof.documents || [];
+    const achou = JSON.stringify(lista).includes(hash);
+    if (achou) {
+      div.innerHTML = "<div class='ok'>✅ DOCUMENTO AUTÊNTICO</div><br>Arquivo: " + file.name + "<br>Hash: " + hash;
+    } else {
+      div.innerHTML = "<div class='erro'>❌ DOCUMENTO NÃO ENCONTRADO / FALSIFICADO</div><br>Arquivo: " + file.name + "<br>Hash: " + hash;
+    }
+  } catch(e) {
+    div.innerHTML = "Erro ao carregar publish_proof.json<br>Hash: " + hash;
+  }
+}
+</script>
+</body>
+</html>
