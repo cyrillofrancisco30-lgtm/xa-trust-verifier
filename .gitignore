@@ -14,3 +14,4 @@ publicar
 verificar
 cartorio_dados/chave_privada.pem
 cartorio_dados/*.sig
+**/*.sig
