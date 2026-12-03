@@ -1,4 +1,3 @@
-
 # XA Trust — Verificador de Confiança
 
 Um recibo só é VÁLIDO se passar em TUDO junto: assinatura + vigência + não revogado na emissão + claim de governança.
@@ -109,7 +108,7 @@ E7 = verificação interna, padrão de mercado
 E14 = prova pública, nível cartório digital
 
 Não pedimos confiança. Pedimos verificação.
-EOF
+
 ## ✅ XA Finance - Verificado na Nuvem (2026-11-25)
 Status: VERIFIED - Run #109 - 9 passed + REPLAY_OK
 E14 Ancora Real | E15 Publica Ancora | E16 Verifica Independente | E17 End-to-End
@@ -122,8 +121,6 @@ Com identificador independente RFC8785: o identificador é o hash do claim canon
 
 Distinção preservada:
 - Homologação demonstrada pelo sistema: resultado verificável, restrito ao escopo dos claims aprovados.
-
-
 
 Sistema externo só gera observação / evidência. Nunca gera verificação XA-TRUST.
 
@@ -148,7 +145,23 @@ Arquivo `teste.txt` ancorado no Bitcoin via OpenTimestamps.
 - **Hash SHA256:** `xa-proof/SHA256.txt`
 - **Prova JSON:** `xa-proof/proof.json`
 
-### Verificar a âncora
+---
+
+# XA-TRUST VERIFIER
+
+Cartório digital verificável - sem confiar, verificar.
+
+## ÂNCORA - Relatório 20261202
+
+- **Relatório:** `cartorio_dados/relatorios/relatorio-20261202.json`
+- **Algoritmo:** SHA-256
+- **Folhas:** 1
+- **Raiz Merkle:** `7f5574b4f1ee16ce635fc1c8c7a32b1186751ea4388f1695d45314e5542015bf`
+- **Prova de inclusão:** `cartorio_dados/prova_0.json`
+- **Raiz (arquivo):** `cartorio_dados/merkle_raiz.txt`
+
+## Como verificar (independente)
 
 ```bash
-./verify.sh
+python3 merkle.py verificar cartorio_dados/prova_0.json
+# Esperado: PROVA VALIDA! Folha pertence a raiz.
