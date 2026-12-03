@@ -1,52 +1,47 @@
+🏠 RELATÓRIO ÚNICO - XA TRUST / VERIFICADOR E19
 
+🏠 Projeto: XA Trust - Verificador de Documento
+🏠 Repositório: https://github.com/cyrillofrancisco30-lgtm/xa-trust-verifier
+🏠 Arquivo principal: verificar.html
+🏠 Data: 03/12/2026
 
----
-*🏠 RELATÓRIO ÚNICO - XA TRUST / VERIFICADOR E19*
-
-*🏠 Projeto:* XA Trust - Verificador de Documento
-*🏠 Repositório:* https://github.com/cyrillofrancisco30-lgtm/xa-trust-verifier
-*🏠 Arquivo principal:* `verificar.html`
-*🏠 Data:* 03/12/2026
-
-*🏠 1. O QUE FOI FEITO*
+🏠 1. O QUE FOI FEITO
 ☐ Verificador E19 criado em HTML puro, sem servidor
 ☐ Usuário escolhe o arquivo
 ☐ Site calcula SHA-256 no próprio navegador
-☐ Compara com a lista em `publish_proof.json`
+☐ Compara com a lista em publish_proof.json
 ☐ Nenhum arquivo é enviado para servidor
 
-*🏠 2. RAIZ PUBLICADA*
-☐ `c90002674dfd937d3c8fdaa309d94e227243c7d971bf099e8b84e155b0a1979e`
+🏠 2. RAIZ PUBLICADA
+☐ c90002674dfd937d3c8fdaa309d94e227243c7d971bf099e8b84e155b0a1979e
 
-*🏠 3. RESULTADO ATUAL*
+🏠 3. RESULTADO ATUAL
 ☐ Verificador funcionando
 ☐ Hash na tela cortado na direita - falta quebra de linha no CSS
 ☐ Por isso ainda não foi possível copiar o hash completo
 
-Hashes parciais capturados:
-☐ Teste 1 - `Carteira_FIls...ancisco.xls`
-`cad8cff19570e207f2673201910a8...` [INCOMPLETO]
-☐ Teste 2 - `BASE NORMATIVA-.docx`
-`ca04b48335a6e4dac1f8bb1f98a1855676f2e8ba25e2...` [INCOMPLETO]
+Hashes parciais:
+☐ Teste 1 - Carteira_FIls...ancisco.xls
+cad8cff19570e207f2673201910a8... [INCOMPLETO]
+☐ Teste 2 - BASE NORMATIVA-.docx
+ca04b48335a6e4dac1f8bb1f98a1855676f2e8ba25e2... [INCOMPLETO]
 
-Resultado nos 2 testes: ❌ DOCUMENTO NÃO ENCONTRADO / FALSIFICADO
-☐ Esperado, pois `publish_proof.json` ainda não tem esses hashes
+Resultado: ❌ DOCUMENTO NÃO ENCONTRADO / FALSIFICADO
+☐ Esperado, pois publish_proof.json ainda não tem esses hashes
 
-*🏠 4. CORREÇÃO APLICADA*
-☐ Adicionado no `<div id="resultado">` e no `<p>` da raiz:
-`word-break:break-all; overflow-wrap:anywhere`
+🏠 4. CORREÇÃO APLICADA
+☐ Adicionado no div id="resultado" e no p da raiz:
+word-break:break-all; overflow-wrap:anywhere
 ☐ Hash vai aparecer inteiro em 2 linhas no celular
 
-*🏠 5. PRÓXIMO PASSO PARA FECHAR O E19*
-☐ Recarregar o `verificar.html` com a correção
+🏠 5. PRÓXIMO PASSO PARA FECHAR O E19
+☐ Recarregar o verificar.html com a correção
 ☐ Verificar o documento oficial de novo
 ☐ Copiar o hash completo de 64 caracteres
-☐ Criar/atualizar o `publish_proof.json` com esse hash
+☐ Criar/atualizar o publish_proof.json com esse hash
 ☐ Verificar de novo e obter: ✅ DOCUMENTO AUTENTICO
 
-*🏠 6. CONCLUSÃO*
+🏠 6. CONCLUSÃO
 ☐ Sistema pronto e funcional
 ☐ Falta só capturar o hash completo de 64 caracteres
 ☐ Para publicar a prova e concluir o E19
----
-
