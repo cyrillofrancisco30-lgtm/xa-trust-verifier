@@ -1,47 +1,52 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>XA Trust - Verificar Documento</title>
-<style>
-#resultado, p { word-break: break-all; overflow-wrap: anywhere; }
-</style>
-</head>
-<body style="font-family:Arial;padding:20px;max-width:800px;margin:auto">
-<h1>🛡️ XA Trust - Verificador E19</h1>
-<p><b>Raiz publicada:</b><br>c90002674dfd937d3c8fdaa309d94e227243c7d971bf099e8b84e155b0a1979e</p>
-<p>Escolha o arquivo PDF para verificar:</p>
-<input type="file" id="arquivo">
-<br><br>
-<button onclick="verificar()" style="background:#16a34a;color:white;padding:15px 30px;border:none;border-radius:10px;font-weight:bold;font-size:16px">VERIFICAR DOCUMENTO</button>
-<div id="resultado" style="margin-top:20px;padding:15px;border-radius:10px;background:#f1f5f9"></div>
-<br>
-<a href="index.html">⬅ Voltar</a>
 
-<script>
-async function verificar(){
-  const f = document.getElementById('arquivo').files[0];
-  const div = document.getElementById('resultado');
-  if(!f){ div.innerHTML = '⚠️ Escolha um arquivo primeiro.'; return; }
-  div.innerHTML = 'Calculando hash...';
-  const buf = await f.arrayBuffer();
-  const hashBuf = await crypto.subtle.digest('SHA-256', buf);
-  const hash = Array.from(new Uint8Array(hashBuf)).map(b=>b.toString(16).padStart(2,'0')).join('');
-  div.innerHTML = '<b>Hash do arquivo:</b><br>' + hash + '<br><br>Buscando prova publicada...';
-  try{
-    const resp = await fetch('publish_proof.json');
-    const prova = await resp.json();
-    const lista = prova.hashes || [];
-    if(lista.includes(hash)){
-      div.innerHTML = '<b style="color:green;font-size:20px">✅ DOCUMENTO AUTENTICO - Hash encontrado na prova publicada</b><br><br><b>Hash:</b><br>' + hash;
-    } else {
-      div.innerHTML = '<b style="color:red;font-size:20px">❌ DOCUMENTO NÃO ENCONTRADO / FALSIFICADO</b><br><br><b>Hash:</b><br>' + hash;
-    }
-  } catch(e){
-    div.innerHTML = '❌ Erro ao carregar publish_proof.json: ' + e;
-  }
-}
-</script>
-</body>
-</html>
+
+---
+*🏠 RELATÓRIO ÚNICO - XA TRUST / VERIFICADOR E19*
+
+*🏠 Projeto:* XA Trust - Verificador de Documento
+*🏠 Repositório:* https://github.com/cyrillofrancisco30-lgtm/xa-trust-verifier
+*🏠 Arquivo principal:* `verificar.html`
+*🏠 Data:* 03/12/2026
+
+*🏠 1. O QUE FOI FEITO*
+☐ Verificador E19 criado em HTML puro, sem servidor
+☐ Usuário escolhe o arquivo
+☐ Site calcula SHA-256 no próprio navegador
+☐ Compara com a lista em `publish_proof.json`
+☐ Nenhum arquivo é enviado para servidor
+
+*🏠 2. RAIZ PUBLICADA*
+☐ `c90002674dfd937d3c8fdaa309d94e227243c7d971bf099e8b84e155b0a1979e`
+
+*🏠 3. RESULTADO ATUAL*
+☐ Verificador funcionando
+☐ Hash na tela cortado na direita - falta quebra de linha no CSS
+☐ Por isso ainda não foi possível copiar o hash completo
+
+Hashes parciais capturados:
+☐ Teste 1 - `Carteira_FIls...ancisco.xls`
+`cad8cff19570e207f2673201910a8...` [INCOMPLETO]
+☐ Teste 2 - `BASE NORMATIVA-.docx`
+`ca04b48335a6e4dac1f8bb1f98a1855676f2e8ba25e2...` [INCOMPLETO]
+
+Resultado nos 2 testes: ❌ DOCUMENTO NÃO ENCONTRADO / FALSIFICADO
+☐ Esperado, pois `publish_proof.json` ainda não tem esses hashes
+
+*🏠 4. CORREÇÃO APLICADA*
+☐ Adicionado no `<div id="resultado">` e no `<p>` da raiz:
+`word-break:break-all; overflow-wrap:anywhere`
+☐ Hash vai aparecer inteiro em 2 linhas no celular
+
+*🏠 5. PRÓXIMO PASSO PARA FECHAR O E19*
+☐ Recarregar o `verificar.html` com a correção
+☐ Verificar o documento oficial de novo
+☐ Copiar o hash completo de 64 caracteres
+☐ Criar/atualizar o `publish_proof.json` com esse hash
+☐ Verificar de novo e obter: ✅ DOCUMENTO AUTENTICO
+
+*🏠 6. CONCLUSÃO*
+☐ Sistema pronto e funcional
+☐ Falta só capturar o hash completo de 64 caracteres
+☐ Para publicar a prova e concluir o E19
+---
+
