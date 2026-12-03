@@ -1,0 +1,13 @@
+[
+  {
+    "protocolo": "XA-20261202-001",
+    "arquivo": "doc1.txt",
+    "tipo": "CERTIDAO",
+    "sha256": "e8aa91a3955623ed622edc54a424e3d1f5ed81cc1ff89417173105f56aaa29b0",
+    "status": "REGISTRADO",
+    "data": "2026-12-02T21:24:29.581067",
+    "hash": "e8aa91a3955623ed622edc54a424e3d1f5ed81cc1ff89417173105f56aaa29b0",
+    "prev_hash": "2f6a8822b37417dda7204b74816119e4a568473d75f80f0a76e6c638d082efca",
+    "hash_registro": "330b3541a112400b7a397c677e7e9fd07b37c4300cb26fbc297eae6f29b8880b"
+  }
+]

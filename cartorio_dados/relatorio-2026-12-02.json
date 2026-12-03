@@ -1,0 +1,15 @@
+{
+  "data": "2026-12-02",
+  "total": 1,
+  "merkle_root": "5d0a9819fd3b971c5c6c274a3ff775350d23d53132f2b95199be920eda4e75e2",
+  "documentos": [
+    {
+      "protocolo": "XA-20261202-001",
+      "arquivo": "doc1.txt",
+      "tipo": "CERTIDAO",
+      "sha256": "e8aa91a3955623ed622edc54a424e3d1f5ed81cc1ff89417173105f56aaa29b0",
+      "status": "REGISTRADO",
+      "data": "2026-12-02T21:24:29.581067"
+    }
+  ]
+}
