@@ -209,3 +209,8 @@ python assinatura.py verificar cartorio_dados/relatorios/relatorio-20261205.json
 ots verify cartorio_dados/relatorios/relatorio-20261205.json.ots
 
 
+
+# Prova Pública XA-TRUST - 05/12/2026
+SHA-256: 81220a15712fe1a2ad37311e0596e5c8fe2dc4ec4f3df8e7985ec5bb89fe833d
+Bloco informado: 978947
+**XA-TRUST - Não é selo, não é PDF: é prova verificável.**
