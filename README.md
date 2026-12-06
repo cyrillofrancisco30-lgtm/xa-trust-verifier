@@ -187,7 +187,7 @@ A prova combina integridade por SHA-256, assinatura digital Ed25519 e carimbo te
 | Relatório | `cartorio_dados/relatorios/relatorio-20261205.json` |
 | Assinatura | `relatorio-20261205.json.sig` |
 | Prova OpenTimestamps | `relatorio-20261205.json.ots` |
-| SHA-256 do relatório | `81220a15712fe1a2ad37311e0596e5c8fe2dc4ec4f3df8e7985ec5bb89fe833d` |
+| SHA-256 do relatório | `ece3afa81de68f7beae8a8ecdc0f87e70447645fb70f61b258a0953c1968fcb4` |
 | Raiz Merkle | `fa44fb5445f3b37131c4bcb021c164878f809c8817f9ee95ce3a01e1834ba7a33` |
 | Bloco Bitcoin informado | `978947` |
 
@@ -210,7 +210,7 @@ ots info cartorio_dados/relatorios/relatorio-20261205.json.ots
 
 
 # Prova Pública XA-TRUST - 05/12/2026
-SHA-256: 81220a15712fe1a2ad37311e0596e5c8fe2dc4ec4f3df8e7985ec5bb89fe833d
+SHA-256: ece3afa81de68f7beae8a8ecdc0f87e70447645fb70f61b258a0953c1968fcb4
 Bloco informado: 978947
 **XA-TRUST - Não é selo, não é PDF: é prova verificável.**
 ```
