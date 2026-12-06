@@ -74,3 +74,10 @@ if __name__ == "__main__":
         print("PROVA VALIDA! Folha pertence a raiz." if ok else "PROVA INVALIDA!")
     else:
         print("Use: raiz <relatorio.json> | verificar <prova.json>")
+
+
+def merkle_root(hashes):
+    return raiz(construir_arvore(hashes))
+
+def merkle_proof(hashes, indice):
+    return prova(construir_arvore(hashes), indice)
