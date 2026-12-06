@@ -165,3 +165,47 @@ Cartório digital verificável - sem confiar, verificar.
 ```bash
 python3 merkle.py verificar cartorio_dados/prova_0.json
 # Esperado: PROVA VALIDA! Folha pertence a raiz.
+
+
+cat >> README.md << 'EOF'
+
+---
+
+# Prova Pública XA-TRUST — Cartório Digital (05/12/2026)
+
+Relatório diário com assinatura Ed25519 e âncora Bitcoin
+
+O XA-TRUST registrou e preparou uma prova criptográfica do relatório diário do cartório referente a 05/12/2026.
+
+A prova combina integridade por SHA-256, assinatura digital Ed25519 e carimbo temporal OpenTimestamps, com confirmação na blockchain Bitcoin.
+
+## Identificação da evidência
+
+| Campo | Valor |
+| --- | --- |
+| Data | 05/12/2026 |
+| Relatório | `cartorio_dados/relatorios/relatorio-20261205.json` |
+| Assinatura | `relatorio-20261205.json.sig` |
+| Prova OpenTimestamps | `relatorio-20261205.json.ots` |
+| SHA-256 do relatório | `81220a15712fe1a2ad37311e0596e5c8fe2dc4ec4f3df8e7985ec5bb89fe833d` |
+| Raiz Merkle | `fa44fb5445f3b37131c4bcb021c164878f809c8817f9ee95ce3a01e1834ba7a33` |
+| Bloco Bitcoin informado | `978947` |
+| Transação informada | `86cd16c8ef5d956cb4dc579574a108402a23e60b76537e13dcec57c6d53c1c1e` |
+
+## Resultado reportado
+
+- Assinatura Ed25519: VALIDADA.
+- OpenTimestamps: carimbo recebido por quatro calendários.
+- Bitcoin: confirmação reportada no bloco 978947.
+- Relatório: hash SHA-256 identificado.
+- Verificação pública: disponibilizada pelo projeto no GitHub Pages.
+
+## Como verificar no Termux
+
+```bash
+cd xa-trust-verifier
+sha256sum cartorio_dados/relatorios/relatorio-20261205.json
+python assinatura.py verificar cartorio_dados/relatorios/relatorio-20261205.json
+ots verify cartorio_dados/relatorios/relatorio-20261205.json.ots
+
+
