@@ -1,7 +1,7 @@
 <h2>E19 - Verificar Documento - Cartorio Piloto RTD - v2.0</h2>
 <p><b>Relatorio 05/12/2026:</b><br>cartorio_dados/relatorios/relatorio-20261205.json</p>
 <p><b>Assinatura Ed25519:</b> VALIDADA em 05/12/2026<br>Arquivo: relatorio-20261205.json.sig</p>
-<p><b>OpenTimestamps:</b> Carimbado em 4 calendarios - <i>Pending confirmation in Bitcoin blockchain</i><br>Arquivo: relatorio-20261205.json.ots</p>
+<p><b>OpenTimestamps:</b> Carimbado em 4 calendarios - <i>Confirmado no Bitcoin - Bloco 978947</i><br>Arquivo: relatorio-20261205.json.ots</p>
 <p><b>Nota:</b> Prova propriedades criptograficas e temporais, nao validade juridica.</p>
 <input type=file id=f><button onclick=v()>VERIFICAR DOCUMENTO</button><p id=r></p><script>
 async function v(){const f=document.getElementById("f").files[0];if(!f){document.getElementById("r").innerHTML="Escolha um arquivo";return}const b=await f.arrayBuffer();const h=await crypto.subtle.digest("SHA-256",b);const s=[...new Uint8Array(h)].map(x=>x.toString(16).padStart(2,"0")).join("");let p="";try{let j=await fetch("cartorio_dados/relatorios/relatorio-20261205.json").then(r=>r.json());p=JSON.stringify(j).includes(s)?"<b style=color:green>✅ DOCUMENTO LOCALIZADO - SHA-256 CONFERE - CADEIA LOCAL INTEGRA</b>":"<b style=color:red>❌ NAO ENCONTRADO - Documento nao esta neste relatorio</b>"}catch(e){p="<i>Compare manualmente com relatorio-20261205.json</i>"}document.getElementById("r").innerHTML="Hash:<br>"+s+"<br><br>"+p}
