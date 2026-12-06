@@ -190,7 +190,6 @@ A prova combina integridade por SHA-256, assinatura digital Ed25519 e carimbo te
 | SHA-256 do relatório | `81220a15712fe1a2ad37311e0596e5c8fe2dc4ec4f3df8e7985ec5bb89fe833d` |
 | Raiz Merkle | `fa44fb5445f3b37131c4bcb021c164878f809c8817f9ee95ce3a01e1834ba7a33` |
 | Bloco Bitcoin informado | `978947` |
-| Transação informada | `86cd16c8ef5d956cb4dc579574a108402a23e60b76537e13dcec57c6d53c1c1e` |
 
 ## Resultado reportado
 
@@ -206,7 +205,7 @@ A prova combina integridade por SHA-256, assinatura digital Ed25519 e carimbo te
 cd xa-trust-verifier
 sha256sum cartorio_dados/relatorios/relatorio-20261205.json
 python assinatura.py verificar cartorio_dados/relatorios/relatorio-20261205.json
-ots verify cartorio_dados/relatorios/relatorio-20261205.json.ots
+ots info cartorio_dados/relatorios/relatorio-20261205.json.ots
 
 
 
@@ -214,3 +213,4 @@ ots verify cartorio_dados/relatorios/relatorio-20261205.json.ots
 SHA-256: 81220a15712fe1a2ad37311e0596e5c8fe2dc4ec4f3df8e7985ec5bb89fe833d
 Bloco informado: 978947
 **XA-TRUST - Não é selo, não é PDF: é prova verificável.**
+```
