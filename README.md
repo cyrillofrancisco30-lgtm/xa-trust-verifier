@@ -167,7 +167,6 @@ python3 merkle.py verificar cartorio_dados/prova_0.json
 # Esperado: PROVA VALIDA! Folha pertence a raiz.
 
 
-cat >> README.md << 'EOF'
 
 ---
 
@@ -199,6 +198,8 @@ A prova combina integridade por SHA-256, assinatura digital Ed25519 e carimbo te
 - Relatório: hash SHA-256 identificado.
 - Verificação pública: disponibilizada pelo projeto no GitHub Pages.
 
+```
+
 ## Como verificar no Termux
 
 ```bash
@@ -206,6 +207,7 @@ cd xa-trust-verifier
 sha256sum cartorio_dados/relatorios/relatorio-20261205.json
 python assinatura.py verificar cartorio_dados/relatorios/relatorio-20261205.json
 ots info cartorio_dados/relatorios/relatorio-20261205.json.ots
+```
 
 
 
@@ -213,4 +215,3 @@ ots info cartorio_dados/relatorios/relatorio-20261205.json.ots
 SHA-256: ece3afa81de68f7beae8a8ecdc0f87e70447645fb70f61b258a0953c1968fcb4
 Bloco informado: 978947
 **XA-TRUST - Não é selo, não é PDF: é prova verificável.**
-```
