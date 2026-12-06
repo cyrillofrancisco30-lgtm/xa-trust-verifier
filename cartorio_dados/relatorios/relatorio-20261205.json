@@ -1,0 +1,13 @@
+{
+  "data": "20261205",
+  "total": 1,
+  "merkle_root": "fa44fb5445f3b37131c4cb021c164878f809c8817f9ee95ce3a01e1834ba7a33",
+  "protocolos": [
+    "XA-20261205-001"
+  ],
+  "versao": "2.0",
+  "ancoragem": "PENDENTE - aguardando OpenTimestamps/Bitcoin",
+  "aviso": "Prova criptografica e temporal, nao certificacao juridica.",
+  "hash_relatorio": "81220a15712fe1a2ad37311e0596e5c8fe2dc4ec4f3df8e7985ec5bb89fe833d",
+  "assinatura_ed25519": null
+}
