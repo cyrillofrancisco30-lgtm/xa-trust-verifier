@@ -1,0 +1,21 @@
+{
+  "protocolo": "XA-20261205-001",
+  "arquivo": "doc3.txt",
+  "tipo": "CERTIDAO",
+  "hash": "fa44fb5445f3b37131c4cb021c164878f809c8817f9ee95ce3a01e1834ba7a33",
+  "data": "2026-12-05T21:03:27.265138",
+  "prev_hash": "480b54f15f2b2586cbe32171ae4728189a0c5788761abff542ca3bfd2ce38c78",
+  "versao": "2.0",
+  "hash_registro": "080b9aacb59f8a3dd612249e293513e5c71f1b0138e653bdffcd902fd886818d",
+  "merkle_proof": [
+    [
+      "fa44fb5445f3b37131c4cb021c164878f809c8817f9ee95ce3a01e1834ba7a33",
+      "dir"
+    ],
+    [
+      "549e7b43958fb7983b9eb4d224e505d3f75018b643df97baecfdf1d50b8381cb",
+      "esq"
+    ]
+  ],
+  "nota": "Prova criptografica e temporal. Nao certifica validade juridica do conteudo."
+}

@@ -1,0 +1,10 @@
+CERTIDAO DE TESTE - XA-TRUST
+Cartorio Piloto - Teste 2 de 3
+
+Documento: Certidao de Nascimento Teste
+Nome: Pedro Teste da Silva
+Data de Nascimento: 06/12/2026
+Mae: Maria Teste
+Pai: Joao Teste
+Cartorio: Cartorio Piloto XA-TRUST
+Prova: Selo XA-TRUST - QR verificavel no Bitcoin

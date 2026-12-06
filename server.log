@@ -1,0 +1,13 @@
+nohup: ignoring input
+::1 - - [03/Dec/2026 05:27:52] "GET / HTTP/1.1" 200 -
+::1 - - [03/Dec/2026 05:27:52] "GET /verificar.html HTTP/1.1" 200 -
+::1 - - [03/Dec/2026 05:41:31] "GET / HTTP/1.1" 200 -
+::1 - - [03/Dec/2026 05:41:32] code 404, message File not found
+::1 - - [03/Dec/2026 05:41:32] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [03/Dec/2026 05:41:38] "GET /verificar.html HTTP/1.1" 200 -
+::1 - - [03/Dec/2026 05:42:31] "GET /publish_proof.json HTTP/1.1" 200 -
+::1 - - [03/Dec/2026 05:46:03] "GET / HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [03/Dec/2026 05:46:33] "GET /verificar.html HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [03/Dec/2026 05:46:43] "GET /verificar.html HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [03/Dec/2026 06:03:40] "GET /verificar.html HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [03/Dec/2026 06:09:12] "GET /verificar.html HTTP/1.1" 200 -

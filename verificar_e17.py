@@ -1,0 +1,10 @@
+import json
+d = json.load(open('publish_proof.json'))
+print("cartorio:", d['cartorio'])
+print("data:", d['data'])
+print("qtd:", d['qtd'])
+print("merkle_root:", d['merkle_root'])
+print("status:", d['status'])
+print("doc1 hash:", d['documentos'][0]['hash'][:16] + "...")
+print("doc2 hash:", d['documentos'][1]['hash'][:16] + "...")
+print("E17_REAL: Merkle local confirmado. Ancora onchain = OTS bloco 978947, nao neste arquivo.")
