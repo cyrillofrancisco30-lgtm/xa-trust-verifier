@@ -1,0 +1,17 @@
+{
+  "version": "XA-TRUST-V3",
+  "claim": {
+    "autor": "Cyrillo Francisco",
+    "data": "2026-11-21",
+    "intent": "declaracao_de_autoria",
+    "mensagem": "Eu sou o autor",
+    "policy": "XA-TRUST",
+    "projeto": "XA-TRUST",
+    "value": 1
+  },
+  "canonical": "{\"autor\":\"Cyrillo Francisco\",\"data\":\"2026-11-21\",\"intent\":\"declaracao_de_autoria\",\"mensagem\":\"Eu sou o autor\",\"policy\":\"XA-TRUST\",\"projeto\":\"XA-TRUST\",\"value\":1}",
+  "canonical_sha256": "cba209217f0b638769b8039513b6aaf94dcaf79c9e7211a16ce4a0e4e3f6362e",
+  "signature_b64": "kOTPlTgeu3IfQr1zckSwMWO+YjSWCgC1wnL1A+0f/+t5bqp54He3htvHgn4KHQ9jZsB/K90WUNtFm0B7SQwyBw==",
+  "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA05odt98y5zZ5vCa1OrfrkBmeUBL1UIe87MMuMdiZXRc=\n-----END PUBLIC KEY-----\n",
+  "proof_type": "Ed25519"
+}

@@ -1,19 +1,31 @@
 {
   "cartorio": "PILOTO RTD",
-  "data": "2026-11-28",
-  "qtd": 2,
-  "merkle_root": "d9c10b69e74ae85c9d016699a658468c342882495ab78a4cb35b18677e15e5ca",
+  "data": "2026-12-06",
+  "qtd": 3,
+  "merkle_root": "bb18c26b4695fb1a5ec962a2531386242cfb5d9a8fbe06f7de5f3fe2347cd1aa",
   "documentos": [
     {
-      "arquivo": "doc1.txt",
-      "hash": "e8aa91a3955623ed622edc54a424e3d1f5ed81cc1ff89417173105f56aaa29b0",
-      "data": "2026-11-28"
+      "arquivo": "teste.txt",
+      "hash": "2f15aff9d62c1154ada63f302fa02b8ca8d805aa39a2082066c11c0dda4bb11b",
+      "prev_hash": "GENESIS",
+      "hash_registro": "3033df2dc65397a206a5f9891a2620c6b68b85acefb714770710a71a29f8e011",
+      "data": "2026-12-06"
     },
     {
-      "arquivo": "doc2.txt",
-      "hash": "87531e59aff841dbb2c2250dfd09c60b51720129875e31310fc01a14f4ab755a",
-      "data": "2026-11-28"
+      "arquivo": "teste2.txt",
+      "hash": "bdaaa8a137641c0b4de2858313565b600e67caef1e52fef00f06ff98f69cce4f",
+      "prev_hash": "3033df2dc65397a206a5f9891a2620c6b68b85acefb714770710a71a29f8e011",
+      "hash_registro": "50ca56f83b18e0c0ef9130ecd5783a81481a2607aedc20f48febc7ebff2f2bef",
+      "data": "2026-12-06"
+    },
+    {
+      "arquivo": "teste2.txt",
+      "hash": "d35943aaca47d261ec7bf63e6ec104315547a41881ce2bc421856b7dfb2f837f",
+      "prev_hash": "50ca56f83b18e0c0ef9130ecd5783a81481a2607aedc20f48febc7ebff2f2bef",
+      "hash_registro": "2f4c961408d35aaab87d1dc51af43a81bd8c15c2f650c85fe8905bd2854d462a",
+      "data": "2026-12-06"
     }
   ],
-  "status": "pronto para tx OP_RETURN"
+  "status": "pronto para tx OP_RETURN / OTS",
+  "hash_relatorio": "41b8c18a0cf809a2e15d3de30add8b500875a59b8e34a24a0afc018123e170e5"
 }
