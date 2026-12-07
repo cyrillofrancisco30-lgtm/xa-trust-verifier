@@ -46,3 +46,18 @@ Esta homologacao declara VERIFIED apenas para CLAIM-E19 / SCOPE-E19.
 Nao declara homologacao generica de toda a plataforma. Nao declara validade juridica do conteudo. Declara apenas prova criptografica e temporal verificavel.
 
 Nota: Prova criptografica e temporal. Nao certificacao validade juridica do conteudo.
+
+## TESTE DE REJEICAO - DOCUMENTO ALTERADO
+
+Data: 06/12/2026
+Metodo: Copia de doc3.txt com adicao de 1 caractere "X". Calculo SHA-256 em clone limpo.
+
+Original doc3.txt:
+Hash: fa44fb5445f3b37131c4cb021c164878f809c8817f9ee95ce3a01e1834ba7a33
+Resultado: MATCH com recibo XA-20261205-001 - ACEITO
+
+Alterado doc3_alterado.txt:
+Hash: cb16b9e73a605c5815701d90e44963cea68f9113f8b5788c484e42c7b9589118
+Resultado: MISMATCH com recibo - REJEITADO
+
+Conclusao: Qualquer alteracao de 1 byte invalida a prova. Sistema rejeita falsificacao.
