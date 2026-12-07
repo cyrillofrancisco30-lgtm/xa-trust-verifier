@@ -1,0 +1,17 @@
+{
+  "assinatura": null,
+  "data": "2026-12-06",
+  "documentos": [
+    {
+      "arquivo": "TERMO_CARTORIO_DIGITAL_PILOTO.md",
+      "data": "2026-12-06",
+      "sha256": "adbbce5b1472406973fb91b3b5398d15892983745f2352e0fd18e21e532484d3"
+    }
+  ],
+  "merkle_convention": "sha256(bytes.fromhex(a)+bytes.fromhex(b))",
+  "merkle_root": "adbbce5b1472406973fb91b3b5398d15892983745f2352e0fd18e21e532484d3",
+  "public_key": null,
+  "quantidade": 1,
+  "sha256_canonico": "3c43a0fb8c464fc4f0646384729eb9e1cef12f8d1e10600eb53f6a338c76afe1",
+  "status": "PENDING_OTS"
+}
