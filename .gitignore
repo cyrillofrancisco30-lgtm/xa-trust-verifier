@@ -15,3 +15,14 @@ verificar
 cartorio_dados/chave_privada.pem
 cartorio_dados/*.sig
 **/*.sig
+e18/chave_privada.pem
+priv_*.pem
+*.pem
+*.bak
+*.tar.gz
+*.ots.bak
+A
+Este
+NO
+O
+se
