@@ -1,5 +1,5 @@
 {
-  "assinatura": null,
+  "assinatura": "498e675c54fa77da6deb9808fa5d36a7b81a0f21e4add96a79e080b2d289af60faa5155af435c34ad732b6bdd78b602c6be4ec43071dc3fb5203433664fef109",
   "data": "2026-12-06",
   "documentos": [
     {
@@ -13,5 +13,6 @@
   "public_key": null,
   "quantidade": 1,
   "sha256_canonico": "3c43a0fb8c464fc4f0646384729eb9e1cef12f8d1e10600eb53f6a338c76afe1",
-  "status": "PENDING_OTS"
+  "status": "PENDING_OTS",
+  "chave_publica": "ba6c2bf8146017199e9e26d4eb1b3f1782f9009869dcace17ec1a4a7511c8358"
 }
