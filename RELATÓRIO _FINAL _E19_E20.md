@@ -24,9 +24,16 @@
 - ad3510d - Ancoragem OTS - E19
 - Repositório: github.com/cyrillofrancisco30-lgtm/xa-trust-verifier
 
-## 6. Limitações do piloto
-- A ancoragem em Bitcoin é prova complementar, não substitui o registro em livro do cartório.
-- O registro oficial continua sendo o do cartório, com fé pública.
-- Não é enviado o documento inteiro para a blockchain, apenas o hash SHA-256. Não há dado pessoal na chain, conforme LGPD.
-- A verificação depende de calendários OpenTimestamps e da rede Bitcoin.
-- Este piloto não altera a atividade registral, apenas adiciona uma camada técnica de prova.
+## PASSO 6 - Verificar (qualquer terceiro pode fazer)
+ots verify TERMO_CARTORIO_DIGITAL_PILOTO.md.ots
+
+ATENÇÃO - ERRO NORMAL NO TERMUX:
+Se aparecer:
+Could not connect to local Bitcoin node: [Errno 111] Connection refused
+
+NÃO É ERRO DO SELO. É só porque o celular não tem um nó Bitcoin local rodando.
+
+A prova real já foi o Success! Timestamp complete no ots upgrade.
+
+Para verificar sem nó local:
+Subir o arquivo .md + .ots em opentimestamps.org > Verify
