@@ -4,7 +4,7 @@
 <body style="background:#0a0a0a;color:white;text-align:center;font-family:sans-serif;padding:20px">
 <h1>XA-TRUST V3</h1>
 <p>Verificar arquivo de FORA do sistema</p>
-<input type="file" id="arquivo" accept=".json" style="padding:10px;background:#222;color:white">
+<input type="file" id="arquivo" accept="*/*" style="padding:10px;background:#222;color:white">
 <br><br>
 <button onclick="verificar()" style="padding:12px 20px;background:#00c853;color:white;border:none;border-radius:8px;font-weight:bold">VERIFICAR ARQUIVO EXTERNO</button>
 <p id="resultado"></p>
@@ -16,8 +16,7 @@ async function verificar(){
   try{
     const claim = JSON.parse(texto);
     if(claim.value !== undefined && claim.signature){
-      document.getElementById('resultado').innerText = 'Arquivo lido de fora! 
-ado. Value: ' + claim.value + ' - Pronto para verificar com Ed25519';
+      document.getElementById('resultado').innerText = 'Arquivo lido de fora! Claim carregado. Value: ' + claim.value + ' - Pronto para verificar com Ed25519';
     } else {
       document.getElementById('resultado').innerText = 'Arquivo lido, mas falta value ou signature!';
     }
