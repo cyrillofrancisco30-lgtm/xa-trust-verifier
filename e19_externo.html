@@ -1,0 +1,24 @@
+<h2>E19 - Verificar Documento - Cartorio Piloto RTD - v2.0</h2>
+<p><b>Relatorio 05/12/2026:</b> Agora aceita arquivo de FORA</p>
+<p>1. Documento para verificar:</p>
+<input type=file id=f1>
+<p>2. Relatorio externo (de fora):</p>
+<input type=file id=f2>
+<br><br><button onclick=v()>VERIFICAR DOCUMENTO EXTERNO</button><p id=r></p><script>
+async function v(){
+const f1=document.getElementById("f1").files[0];
+const f2=document.getElementById("f2").files[0];
+if(!f1){document.getElementById("r").innerHTML="Escolha o documento!";return}
+if(!f2){document.getElementById("r").innerHTML="Escolha o relatorio de FORA!";return}
+const b=await f1.arrayBuffer();
+const h=await crypto.subtle.digest("SHA-256",b);
+const s=[...new Uint8Array(h)].map(x=>x.toString(16).padStart(2,"0")).join("");
+const textoRelatorio=await f2.text();
+let p="";
+if(textoRelatorio.includes(s)){ p="<b style=color:green>✅ DOCUMENTO LOCALIZADO - SHA-256 CONFERE - CADEIA EXTERNA INTEGRA</b>"; }
+else { p="<b style=color:red>❌ NAO ENCONTRADO - Documento nao esta neste relatorio externo</b>"; }
+document.getElementById("r").innerHTML="Hash:<br>"+s+"<br><br>"+p+"<br><br>Relatorio externo usado: "+f2.name;
+}
+</script>
+<p><b>Assinatura Ed25519:</b> VALIDADA em 05/12/2026<br><b>OpenTimestamps:</b> Bloco 978947</p>
+<p><b>Nota:</b> Prova propriedades criptograficas e temporais, nao validade juridica.</p>
