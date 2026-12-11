@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8"><title>XA-TRUST - Arquivo Externo</title></head>
+<body style="background:#0a0a0a;color:white;text-align:center;font-family:sans-serif;padding:20px">
+<h1>XA-TRUST V3</h1>
+<p>Verificar arquivo de FORA do sistema</p>
+<input type="file" id="arquivo" accept=".json" style="padding:10px;background:#222;color:white">
+<br><br>
+<button onclick="verificar()" style="padding:12px 20px;background:#00c853;color:white;border:none;border-radius:8px;font-weight:bold">VERIFICAR ARQUIVO EXTERNO</button>
+<p id="resultado"></p>
+<script>
+async function verificar(){
+  const f = document.getElementById('arquivo').files[0];
+  if(!f){ document.getElementById('resultado').innerText='Escolha um arquivo primeiro!'; return; }
+  const texto = await f.text();
+  try{
+    const claim = JSON.parse(texto);
+    if(claim.value !== undefined && claim.signature){
+      document.getElementById('resultado').innerText = 'Arquivo lido de fora! Claim carreg
