@@ -16,4 +16,14 @@ async function verificar(){
   try{
     const claim = JSON.parse(texto);
     if(claim.value !== undefined && claim.signature){
-      document.getElementById('resultado').innerText = 'Arquivo lido de fora! Claim carreg
+      document.getElementById('resultado').innerText = 'Arquivo lido de fora! 
+ado. Value: ' + claim.value + ' - Pronto para verificar com Ed25519';
+    } else {
+      document.getElementById('resultado').innerText = 'Arquivo lido, mas falta value ou signature!';
+    }
+  }catch(e){ document.getElementById('resultado').innerText = 'Erro: arquivo nao e JSON valido!'; }
+}
+</script>
+<p>Por Francisco Fernando Lopes Cyrillo</p>
+</body>
+</html>
